@@ -1,4 +1,4 @@
-**Edit:** version numbers are older in this document, but the process works all the same.
+**Edit:** version numbers for the listed src files are older in this document, but the process works all the same.
 
 The boilerplate comes with a Grunt setup that will compile all the JS files together and distribute them to a build directory.
 
